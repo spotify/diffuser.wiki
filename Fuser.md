@@ -1,5 +1,3 @@
-# Fuser Background
-
 Rendering UIs is only half of the puzzle. We also need to be able to define how our application should respond to user interaction. We identified the following pattern:
 
 1. Register a listener, i.e. `view.addTarget(self, #selector(..), for: .someInteractionEvent)`
