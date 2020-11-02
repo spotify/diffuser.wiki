@@ -1,5 +1,3 @@
-# Diffuser Background
-
 We want our UIs to be as simple as possible when writing applications.
 The UI should not know how to make network requests, read from databases, or make any decisions
 relevant to our application at all. They should simply be a visual representation of the current
