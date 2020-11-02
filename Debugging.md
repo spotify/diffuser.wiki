@@ -1,5 +1,3 @@
-# Debugging
-
 This page will give you some tips for debugging the Diffuser and Fuser.
 We hope these tips prove useful, but please note that the most effective way to debug them - and to prevent bugs in the first place - is to understand how they work. Our [Diffuser](https://ghe.spotify.net/antipasta/diffuser/wiki/Diffuser) and [Fuser](https://ghe.spotify.net/antipasta/diffuser/wiki/Fuser) overviews should give you this knowledge.
 
