@@ -1,4 +1,4 @@
-Dif(fuser) lets you declaratively define relationships between immutable data and side-effects. It was intended to be used for UI development, but the APIs are general enough to be applied to any domain.
+Dif(fuser) lets you declaratively define relationships between immutable data and side effects. It was intended to be used for UI development, but the APIs are general enough to be applied to any domain.
 
 This library contains two main building blocks: `Diffuser` and `Fuser`.
 `Diffuser` lets you define how data should be translated into side-effects, and `Fuser` lets you define how side-effects should be transformed back into data. By combining these two, you can effectively wrap a side-effecting domain entirely in a pure context.
